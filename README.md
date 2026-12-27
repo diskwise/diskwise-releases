@@ -11,7 +11,7 @@ Free to use. macOS only, for Apple Silicon and Intel.
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/vishnuchilamakuru/diskwise-releases/HEAD/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/diskwise/diskwise-releases/HEAD/install.sh | sh
 ```
 
 This downloads the latest release, verifies its checksum and puts one file, `diskwise`, in `~/.local/bin`. It doesn't use sudo. If that folder isn't on your PATH, the installer prints the line to add. You can [read the script](install.sh) first.
@@ -53,7 +53,7 @@ It looks for leftovers from Xcode, Homebrew, npm, pnpm, pip, uv, Gradle, Rust, P
 
 ## Download by hand
 
-Get the file for your Mac from the [latest release](https://github.com/vishnuchilamakuru/diskwise-releases/releases/latest): `aarch64` for Apple Silicon, `x86_64` for Intel. Each has a `.sha256` file for checking the download.
+Get the file for your Mac from the [latest release](https://github.com/diskwise/diskwise-releases/releases/latest): `aarch64` for Apple Silicon, `x86_64` for Intel. Each has a `.sha256` file for checking the download.
 
 diskwise isn't signed with an Apple developer certificate yet, so macOS may block a copy you downloaded in a browser. If it does, go to System Settings > Privacy & Security and choose **Open Anyway**.
 
@@ -67,6 +67,6 @@ The list of items it moved is kept in `~/Library/Application Support/diskwise`. 
 
 ## Problems and licence
 
-Found a problem? [Open an issue](https://github.com/vishnuchilamakuru/diskwise-releases/issues).
+Found a problem? [Open an issue](https://github.com/diskwise/diskwise-releases/issues).
 
 Free for personal and internal business use, not to be redistributed. The full licence is inside each download. The source code is private.

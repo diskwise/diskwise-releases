@@ -5,7 +5,7 @@
 # No sudo. Nothing is changed except the one binary in the install folder.
 set -eu
 
-REPO="vishnuchilamakuru/diskwise-releases"
+REPO="diskwise/diskwise-releases"
 BASE="${DISKWISE_BASE:-https://github.com/$REPO/releases}"
 DEST="${DISKWISE_DIR:-$HOME/.local/bin}"
 
