@@ -2,7 +2,7 @@
 
 **Know what's safe to delete.** diskwise finds disk space you can get back on your Mac, tells you why each item is safe to remove, and moves only what you pick to the Trash.
 
-Free to use. macOS only, for Apple Silicon and Intel.
+Free to use. macOS only, for Apple Silicon and Intel. Built in Rust.
 
 **[See the website](https://diskwise.github.io/)** for the video, a small demo and more screens.
 
