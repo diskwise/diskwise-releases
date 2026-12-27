@@ -11,12 +11,14 @@ Free to use. macOS only, for Apple Silicon and Intel. Built in Rust.
 ## Install
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/diskwise/diskwise-releases/HEAD/install.sh | sh
+/usr/bin/curl -fsSL https://raw.githubusercontent.com/diskwise/diskwise-releases/HEAD/install.sh | sh
 ```
 
 This downloads the latest release, verifies its checksum and puts one file, `diskwise`, in `~/.local/bin`. It doesn't use sudo. If that folder isn't on your PATH, the installer prints the line to add. You can [read the script](install.sh) first.
 
 Run the same command again to update.
+
+**If it fails with a certificate or "download failed" error:** the command uses the macOS `curl` on purpose, because other copies (Anaconda, Homebrew) often don't trust the certificates that antivirus or company VPNs add. If it still fails, turn the VPN or web-shield off for a minute and run it again, or download the `.tar.gz` for your chip from the [releases page](https://github.com/diskwise/diskwise-releases/releases/latest), unpack it, and copy `diskwise` anywhere on your PATH. Never use `curl -k`.
 
 ## Use
 
