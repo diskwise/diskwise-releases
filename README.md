@@ -4,6 +4,10 @@
 
 Free to use. macOS only, for Apple Silicon and Intel.
 
+**[See the website](https://diskwise.github.io/)** for the video, a small demo and more screens.
+
+<a href="https://diskwise.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://diskwise.github.io/assets/report-dark.jpg"><img src="https://diskwise.github.io/assets/report.jpg" alt="The diskwise report screen: items grouped by label, with sizes and reasons. Demo data." width="720"></picture></a>
+
 ## Install
 
 ```sh
