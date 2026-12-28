@@ -55,7 +55,7 @@ It looks for leftovers from Xcode, Homebrew, npm, pnpm, pip, uv, Gradle, Rust, P
 
 ## Download by hand
 
-Not comfortable with the terminal? [Download for Mac](https://github.com/diskwise/diskwise-releases/releases/latest/download/Diskwise-mac.zip), unzip it and double-click `Open-Diskwise.command`. It starts diskwise in your browser; close the window to stop it. It includes both Apple Silicon and Intel builds.
+Not comfortable with the terminal? [Download for Mac](https://github.com/diskwise/diskwise-releases/releases/latest/download/Diskwise-mac.zip), unzip it, drag **Diskwise** to your Applications folder and double-click it. Your browser opens with diskwise; press **Quit** (top right) when you are done, or just close the tab and it stops after a few minutes. It includes both Apple Silicon and Intel builds. The first time, macOS may ask you to choose **Open Anyway** in System Settings > Privacy & Security.
 
 Or get just the program:
 
